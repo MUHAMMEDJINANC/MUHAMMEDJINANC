@@ -1,9 +1,19 @@
 # CSV Quality Checker
 
-Python CLI that checks a CSV for missing and duplicate identifiers and reports valid rows. Uses only the standard library.
+![CSV quality checker — conceptual data flow](cover.png)
 
-Run: `python main.py sample.csv --key transaction_id`
+A small Python command-line tool that validates identifiers in CSV files and reports missing identifiers, duplicate keys and valid records. Uses only the Python standard library.
 
-Example output for the included sample: 2 valid, 1 missing, 1 duplicate.
+## Run
 
-Starter portfolio project; review and extend before presenting as your own work.
+```bash
+python main.py sample.csv --key transaction_id
+```
+
+Expected output summary for the included synthetic sample: **2 valid, 1 missing, 1 duplicate**.
+
+## Skills demonstrated
+
+CSV parsing, command-line arguments, input validation, duplicate detection and data-quality reporting.
+
+**Status:** AI-assisted starter portfolio project using synthetic data. Review, run, test and extend it before presenting it as original or production work.

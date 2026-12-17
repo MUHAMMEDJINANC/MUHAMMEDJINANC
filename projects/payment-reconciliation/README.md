@@ -1,7 +1,19 @@
 # Payment Reconciliation
 
-Python CLI comparing transaction totals between two CSV files using exact decimal arithmetic. Reports matches, missing transactions and amount mismatches. Synthetic data only; not production financial software.
+![Payment reconciliation — conceptual data flow](cover.png)
 
-Run: `python main.py source.csv settlement.csv`
+A Python CLI starter project that compares transaction totals across two CSV inputs using exact decimal arithmetic. It summarizes matching transactions, missing transactions and amount discrepancies.
 
-Starter portfolio project; review and extend before presenting as your own work.
+## Run
+
+```bash
+python main.py source.csv settlement.csv
+```
+
+The included files contain synthetic examples. No client data, payment credentials or production systems are used.
+
+## Skills demonstrated
+
+CSV ingestion, ID-based data matching, exact decimal comparisons, settlement reconciliation and exception reporting.
+
+**Status:** AI-assisted starter example; not production financial software. Review, run, test and extend it before presenting as original work.

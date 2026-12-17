@@ -1,79 +1,75 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Muhammed Jinan C — Software Engineer"/>
+<img src="./assets/profile-banner.png" alt="Muhammed Jinan C — Software Engineer, Backend, Data Engineering and QA Automation. 100+ pipelines, 50+ connectors, approximately 70% processing improvement." width="100%" />
 
-### Software Engineer | Backend & Data Engineering | AI Enthusiast
+### Software Engineer · Backend & Data Engineering · AI Enthusiast
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://muhammedjinanc.github.io/portfolio/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-356759?style=for-the-badge&logo=googlechrome&logoColor=white)](https://muhammedjinanc.github.io/portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammedjinan-c/)
+[![Resume](https://img.shields.io/badge/Resume-PDF-B45309?style=for-the-badge)](https://muhammedjinanc.github.io/portfolio/assets/Muhammed-Jinan-C-Resume.pdf?v=20261217-2)
+[![Email](https://img.shields.io/badge/Email-Contact-475569?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muhammedjinanch@gmail.com)
 
 </div>
 
-## 👋 About me
+## About me
 
-I'm **Muhammed Jinan C**, a software engineer based in **Bengaluru, India**, with **around 2 years of experience** spanning backend development, data engineering, integrations, and app development.
+I am a software and data engineer based in **Bengaluru, India**, with around **2 years of hands-on experience** across backend development, financial data engineering, integrations, automated testing and IoT mobile applications.
 
-- 🔧 Building reliable solutions with **Python, Java, SQL, and REST APIs**
-- ⚙️ Experience delivering **100+ data pipelines / automated workflows** and **50+ reusable API connectors**
-- 🚀 Improved data-processing performance by **up to 70%** through optimization and workflow tuning
-- 🧠 Exploring **AI engineering, full-stack products, and system design**
-- 🤝 Interested in software engineering and open-source collaboration
+- **100+ data pipelines** and automated workflows; **50+ reusable REST API connectors**.
+- Approximately **70% processing performance improvement** through code and workflow optimization.
+- Payment gateway MIS and financial reconciliation experience across **35 payment gateways and financial partners**.
+- QA automation with **Playwright and Testsigma**, and mobile testing with **.NET MAUI, BLE and Wi-Fi**.
+- Exploring AI engineering, computer vision and scalable backend systems.
 
-> I enjoy turning complicated workflows into simple, reliable software.
+## Featured projects
 
-## 🛠️ Technologies
+<table>
+<tr><td width="50%" valign="top"><a href="https://github.com/MUHAMMEDJINANC/cherukadAi"><img src="https://raw.githubusercontent.com/MUHAMMEDJINANC/cherukadAi/main/docs/cover.png" width="100%" alt="CherukadAI — conceptual project cover"/></a><br/><b><a href="https://github.com/MUHAMMEDJINANC/cherukadAi">CherukadAI</a></b><br/>Multi-tenant AI platform scaffold · FastAPI · Next.js · PostgreSQL · Redis · Celery.</td><td width="50%" valign="top"><a href="https://github.com/MUHAMMEDJINANC/portfolio"><img src="https://raw.githubusercontent.com/MUHAMMEDJINANC/portfolio/main/docs/cover.png" width="100%" alt="Developer Portfolio — conceptual project cover"/></a><br/><b><a href="https://github.com/MUHAMMEDJINANC/portfolio">Developer Portfolio</a></b><br/>Live GitHub Pages profile, professional case studies and downloadable CV. <a href='https://muhammedjinanc.github.io/portfolio/'>Live website</a>.</td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/MUHAMMEDJINANC/project-tracker"><img src="https://raw.githubusercontent.com/MUHAMMEDJINANC/project-tracker/main/docs/cover.png" width="100%" alt="Project Tracker — conceptual project cover"/></a><br/><b><a href="https://github.com/MUHAMMEDJINANC/project-tracker">Project Tracker</a></b><br/>Full-stack learning repository · Spring Boot · Vue · JPA · MySQL · Flyway.</td><td width="50%" valign="top"><a href="https://github.com/MUHAMMEDJINANC/todo"><img src="https://raw.githubusercontent.com/MUHAMMEDJINANC/todo/master/docs/cover.png" width="100%" alt="Task Management API — conceptual project cover"/></a><br/><b><a href="https://github.com/MUHAMMEDJINANC/todo">Task Management API</a></b><br/>Backend learning repository · Java 17 · Spring Boot · REST CRUD · MySQL.</td></tr>
+<tr><td width="50%" valign="top"><a href="./projects/csv-quality-checker"><img src="./projects/csv-quality-checker/cover.png" width="100%" alt="CSV Quality Checker project flow"/></a><br/><b><a href="./projects/csv-quality-checker">CSV Quality Checker</a></b><br/>Synthetic-data Python CLI for identifier validation and duplicate detection.</td><td width="50%" valign="top"><a href="./projects/payment-reconciliation"><img src="./projects/payment-reconciliation/cover.png" width="100%" alt="Payment Reconciliation project flow"/></a><br/><b><a href="./projects/payment-reconciliation">Payment Reconciliation</a></b><br/>Synthetic-data Python CLI for exact decimal comparison and discrepancy reporting.</td></tr>
+<tr><td width="50%" valign="top"><a href="https://muhammedjinanc.github.io/portfolio/#visual-independence"><img src="./assets/visual-independence.png" width="100%" alt="Visual Independence academic project flow"/></a><br/><b><a href="https://muhammedjinanc.github.io/portfolio/#visual-independence">Visual Independence &amp; Voice Feedback</a></b><br/>May 2024 B.Tech team capstone: Raspberry Pi, Python, OpenCV, object detection and text-to-speech.</td><td width="50%" valign="top"><a href="https://github.com/MUHAMMEDJINANC/Bootstrap-project"><img src="https://raw.githubusercontent.com/MUHAMMEDJINANC/Bootstrap-project/main/docs/cover.png" width="100%" alt="Responsive Login Demo — conceptual project cover"/></a><br/><b><a href="https://github.com/MUHAMMEDJINANC/Bootstrap-project">Responsive Login Demo</a></b><br/>Frontend practice · Bootstrap 4 · JavaScript. Client-side demonstration, not real authentication.</td></tr>
+</table>
 
-**Languages**
+The architecture and project images are illustrative, not screenshots of running applications. The two Python starter projects were AI-assisted learning examples; they use synthetic data and should be reviewed and extended before being presented as original work.
 
-![Languages](https://skillicons.dev/icons?i=java,python,js,ts,cs,c,html,css&perline=8)
+## Engineering toolkit
 
-**Frameworks, databases & tools**
-
-![Stack](https://skillicons.dev/icons?i=spring,fastapi,react,nextjs,nodejs,postgres,mysql,mongodb,redis,docker,git,github,gcp&perline=7)
-
-**Also:** ETL/ELT · REST APIs · SQL · BigQuery · Google Cloud Storage · Validation & Reconciliation · Workflow Automation · IoT
-
-## 🚀 Featured projects
-
-| Project | Highlights | Links |
-| --- | --- | --- |
-| **🤖 CherukadAI** | AI orchestration architecture using FastAPI, Next.js, TypeScript, PostgreSQL, Redis, Celery & Docker | [Repository](https://github.com/MUHAMMEDJINANC/cherukadAi) |
-| **🌐 Developer Portfolio** | Personal portfolio developed using React | [Live website](https://muhammedjinanc.github.io/portfolio/) · [Code](https://github.com/MUHAMMEDJINANC/portfolio) |
-| **📋 Project Tracker** | Project-tracking application repository | [Repository](https://github.com/MUHAMMEDJINANC/project-tracker) |
-| **✅ To-Do** | Task management project repository | [Repository](https://github.com/MUHAMMEDJINANC/todo) |
-
-## 🧪 Starter portfolio projects
-
-Small AI-assisted learning projects with synthetic sample data and runnable Python CLI examples.
-
-| Project | Focus |
+| Domain | Tools &amp; technologies |
 | --- | --- |
-| [CSV Quality Checker](./projects/csv-quality-checker) | Missing IDs, duplicate detection and validation summaries |
-| [Payment Reconciliation](./projects/payment-reconciliation) | Transaction matching, decimal arithmetic and discrepancy reporting |
+| Languages | Java, Python, SQL, JavaScript, C#, HTML, CSS |
+| Backend &amp; full stack | Spring Boot, Spring Web, Spring Data JPA, REST APIs, MySQL, Maven, React |
+| Data engineering | ETL/ELT, BigQuery, Google Cloud Storage, GCP, SFTP, data quality, reconciliation |
+| AI &amp; computer vision | OpenCV, Raspberry Pi, object detection, FastAPI / Next.js (learning projects) |
+| Software quality | Playwright, Testsigma, functional testing, E2E, regression, debugging |
+| Mobile &amp; IoT | .NET MAUI, XAML/XML, BLE and Wi-Fi testing |
+| Developer tools | Git, GitHub, Docker (learning projects), VS Code |
 
-## 💼 Experience highlights
+## Professional experience
 
-**BlueCopa — Junior Data Engineer**
-- Built pipelines, transformations, validations, API integrations and automated workflows.
-- Worked on backend troubleshooting, production issues and processing optimization.
+**Asset10 Software Pvt. Ltd. (BlueCopa) — Junior Data Engineer**
+
+- Developed and maintained enterprise data pipelines, API connectors, validations and transformations.
+- Contributed to the Flipkart client payment gateway MIS and financial reconciliation project, including multi-source ingestion, settlement processing, reconciliation and operational reporting.
+- Automated QA scenarios and supported production troubleshooting.
 
 **InThings Technologies — Mobile App Developer Intern**
-- Worked on mobile application features, IoT hardware communication, configuration and integration testing.
 
-## 📊 GitHub activity
+- Contributed to a cross-platform IoT application using .NET MAUI and C#.
+- Tested hardware/sensor connectivity through BLE and Wi-Fi and investigated connectivity issues.
 
-<div align="center">
+## Learning &amp; practice repositories
 
-[View my GitHub contributions and repositories](https://github.com/MUHAMMEDJINANC?tab=repositories)
+- [Dairy Management System](https://github.com/MUHAMMEDJINANC/dairyManagment) — requirements and planned workflow, not yet implemented.
+- [Spring Boot practice](https://github.com/MUHAMMEDJINANC/test-spring-boot) — starter learning plan.
+- [Git practice](https://github.com/MUHAMMEDJINANC/git_practice) and [Merge practice](https://github.com/MUHAMMEDJINANC/merge) — version-control exercises.
 
-</div>
+## Education &amp; training
 
-## 📫 Connect
+- **B.Tech in Computer Science &amp; Engineering** — MEA Engineering College, KTU, 2024.
+- **Junior Software Developer – Level 3** — NCVET-recognized Java full-stack development training, 450 hours.
 
-Open to **Software Engineer, Backend Developer, Python Developer and AI Engineer** opportunities.
+## Connect
 
-[**Portfolio**](https://muhammedjinanc.github.io/portfolio/) · [**LinkedIn**](https://www.linkedin.com/in/muhammedjinan-c/)
+Interested in software engineering, data engineering, backend development, and AI engineering opportunities.
 
-<div align="center">
-
-</div>
+[**Portfolio**](https://muhammedjinanc.github.io/portfolio/) · [**LinkedIn**](https://www.linkedin.com/in/muhammedjinan-c/) · [**Email**](mailto:muhammedjinanch@gmail.com) · [**Repositories**](https://github.com/MUHAMMEDJINANC?tab=repositories)
