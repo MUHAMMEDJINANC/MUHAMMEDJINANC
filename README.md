@@ -1,13 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:2563eb,100:06b6d4&height=210&section=header&text=Muhammed%20Jinan%20C&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Backend%20%26%20Data%20Engineering&descAlignY=60&descSize=17" width="100%" alt="Muhammed Jinan C banner"/>
+<img src="./assets/banner.svg" width="100%" alt="Muhammed Jinan C — Software Engineer"/>
 
 ### Software Engineer | Backend & Data Engineering | AI Enthusiast
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://muhammedjinanc.github.io/portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammedjinan-c/)
 
-![Profile views](https://komarev.com/ghpvc/?username=MUHAMMEDJINANC&label=Profile%20views&color=2563eb&style=flat)
 </div>
 
 ## 👋 About me
@@ -56,9 +55,7 @@ I'm **Muhammed Jinan C**, a software engineer based in **Bengaluru, India**, wit
 
 <div align="center">
 
-![GitHub streak](https://streak-stats.demolab.com?user=MUHAMMEDJINANC&theme=github-dark-blue&hide_border=true)
-
-![Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MUHAMMEDJINANC&layout=compact&theme=github_dark&hide_border=true&langs_count=8)
+[View my GitHub contributions and repositories](https://github.com/MUHAMMEDJINANC?tab=repositories)
 
 </div>
 
@@ -69,5 +66,5 @@ Open to **Software Engineer, Backend Developer, Python Developer and AI Engineer
 [**Portfolio**](https://muhammedjinanc.github.io/portfolio/) · [**LinkedIn**](https://www.linkedin.com/in/muhammedjinan-c/)
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,100:0f172a&height=110&section=footer" width="100%" alt=""/>
+
 </div>
