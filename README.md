@@ -42,6 +42,15 @@ I'm **Muhammed Jinan C**, a software engineer based in **Bengaluru, India**, wit
 | **📋 Project Tracker** | Project-tracking application repository | [Repository](https://github.com/MUHAMMEDJINANC/project-tracker) |
 | **✅ To-Do** | Task management project repository | [Repository](https://github.com/MUHAMMEDJINANC/todo) |
 
+## 🧪 Starter portfolio projects
+
+Small AI-assisted learning projects with synthetic sample data and runnable Python CLI examples.
+
+| Project | Focus |
+| --- | --- |
+| [CSV Quality Checker](./projects/csv-quality-checker) | Missing IDs, duplicate detection and validation summaries |
+| [Payment Reconciliation](./projects/payment-reconciliation) | Transaction matching, decimal arithmetic and discrepancy reporting |
+
 ## 💼 Experience highlights
 
 **BlueCopa — Junior Data Engineer**
