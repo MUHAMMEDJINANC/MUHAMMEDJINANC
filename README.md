@@ -27,13 +27,13 @@ I am a software and data engineer based in **Bengaluru, India**, with around **2
 
 <a href="./projects/careerpilot"><img src="./projects/careerpilot/docs/cover.png" width="100%" alt="CareerPilot concept illustration: web app, Android launcher, private user workspaces and job discovery workflow" /></a>
 
-A live, AI-assisted engineering project that helps job seekers discover opportunities, match resumes and organize applications. Includes per-user data isolation, a review queue, public employer-feed integrations, an Android launcher, and a portable FastAPI backend.
+A live, AI-assisted engineering project that helps job seekers discover opportunities, match resumes, check ATS alignment against a pasted job description, and organize applications. Includes per-user data isolation, a review queue, public employer-feed integrations, an Android launcher, and a portable FastAPI backend.
 
 [![Live App](https://img.shields.io/badge/Live_App-Open-5946D9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://careerpilot-job-workspace.arcaneledge1024.chatgpt.site/)
 [![Source](https://img.shields.io/badge/Source-Explore-24292F?style=for-the-badge&logo=github&logoColor=white)](./projects/careerpilot)
 [![Android APK](https://img.shields.io/badge/Android-APK-16836B?style=for-the-badge&logo=android&logoColor=white)](./projects/careerpilot/CareerPilot.apk)
 
-**Stack:** JavaScript · Python · FastAPI · SQLite · Cloudflare Workers · D1/R2. **Quality:** 13 Worker tests passed, including user isolation. The mobile APK opens the web workspace; job submissions require review and manual confirmation.
+**Stack:** JavaScript · Python · FastAPI · SQLite · Cloudflare Workers · D1/R2. **Quality:** 16 Worker and ATS tests passed, including user isolation. The mobile APK opens the web workspace; job submissions require review and manual confirmation.
 
 <table>
 <tr><td width="50%" valign="top"><a href="https://github.com/MUHAMMEDJINANC/cherukadAi"><img src="https://raw.githubusercontent.com/MUHAMMEDJINANC/cherukadAi/main/docs/cover.png" width="100%" alt="CherukadAI — conceptual project cover"/></a><br/><b><a href="https://github.com/MUHAMMEDJINANC/cherukadAi">CherukadAI</a></b><br/>Multi-tenant AI platform scaffold · FastAPI · Next.js · PostgreSQL · Redis · Celery.</td><td width="50%" valign="top"><a href="https://github.com/MUHAMMEDJINANC/portfolio"><img src="https://raw.githubusercontent.com/MUHAMMEDJINANC/portfolio/main/docs/cover.png" width="100%" alt="Developer Portfolio — conceptual project cover"/></a><br/><b><a href="https://github.com/MUHAMMEDJINANC/portfolio">Developer Portfolio</a></b><br/>Live GitHub Pages profile, professional case studies and downloadable CV. <a href='https://muhammedjinanc.github.io/portfolio/'>Live website</a>.</td></tr>

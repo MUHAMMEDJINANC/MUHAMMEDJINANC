@@ -1,5 +1,5 @@
 # CareerPilot | Multi-user job workspace
-CareerPilot is an AI-assisted engineering project for job discovery, resume matching and application organization. It supports individual workspaces, documented public employer-feed discovery, deterministic matching, a review queue, and an Android launcher.
+CareerPilot is an AI-assisted engineering project for job discovery, resume matching and application organization. It supports individual workspaces, documented public employer-feed discovery, deterministic matching, an ATS resume checker, a review queue, and an Android launcher.
 
 ![CareerPilot — project illustration](docs/cover.png)
 
@@ -10,7 +10,7 @@ CareerPilot is an AI-assisted engineering project for job discovery, resume matc
 - Public Greenhouse, Lever and Ashby feeds; deterministic matching and application preparation.
 - Responsive browser app, optional desktop Chrome assistant and Android launcher (Android 7+).
 - FastAPI/SQLite portable backend and a hosted Cloudflare Worker with D1/R2 storage.
-- 13 automated Worker tests passed at the multi-user release, including session isolation and private-record protection.
+- 16 automated Worker and ATS tests passed, including session isolation, private-record protection, deterministic scoring and keyword matching.
 
 **Important:** Job submission requires the user to review and submit on the employer website. The Android APK opens the existing web app, so it needs network connectivity and ChatGPT sign-in; desktop extension features are not available on Android. The APK package and digital signatures were checked, but physical Android installation has not yet been tested. No private data or signing keys are shipped here.
 
@@ -155,3 +155,18 @@ Greenhouse, Lever and Ashby discovery continues to use their existing public rea
 ## Recommended employer-feed setup
 
 The Job portals and Automation center pages include a single-click recommended-feed setup. The curated list includes 12 public ATS boards found through employers' public listings for Bengaluru software/data roles. The control adds missing boards in order, with no duplicate provider/board keys, and honors the existing 12-feed limit. Existing paused or custom feeds are not changed or removed. A manual discovery run in a completely empty workspace first adds the recommended feeds; it never re-enables deliberately paused feeds. No credential or paid service is required to configure the public feeds. Availability of individual API endpoints and job listings changes; a configured feed is not proof that the hosted environment can retrieve it. Existing discovery and submission policy is unchanged.
+
+## ATS checker
+Open **ATS checker** from the sidebar or Dashboard. Paste the complete job description
+and select a saved resume, upload a PDF/DOCX/TXT (5 MB maximum), or paste resume text.
+The tool works entirely in the browser without an AI API; it does not save this
+analysis to the server. PDF processing reads up to the first 20 pages; scanned
+documents may need OCR or manually pasted text.
+
+The deterministic estimate uses 55 points for recognized job skills (core skills
+weighted twice relative to preferred skills), 25 for unique job keyword coverage,
+10 for explicit experience evidence, and 10 for readable text and standard resume
+sections. Unspecified experience or undetected skill criteria are reallocated to
+keyword coverage. Results show matched/missing terms, breakdown and improvement
+suggestions. Employer ATS systems differ; this is not a guaranteed or official
+ATS score, and keyword presence does not verify experience.

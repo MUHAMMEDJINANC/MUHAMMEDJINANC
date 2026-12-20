@@ -203,3 +203,54 @@ test('public registration protects private records and rejects stale-account wri
  assert.equal((await call('/api/state','bob','PUT',null)).status,409);
  assert.equal(dbCalls,before);
 });
+
+test('ATS estimates are deterministic, bounded, and distinguish relevant from unrelated resumes',async()=>{
+ const {analyzeATS}=await import('../ui/ats.js');
+ const jd='Data Engineer\nRequired qualifications\nPython, SQL, BigQuery, ETL and data pipelines. At least 2+ years of experience.\nPreferred qualifications\nAirflow, Docker.';
+ const r='Data Engineer\nSummary\n2 years of professional experience in data engineering and building reliable data pipelines with SQL Python BigQuery ETL. Created maintained and validated financial datasets in production.\nExperience\nImplemented data pipelines and SQL transformations with BigQuery and Airflow.\nSkills\nPython, SQL, BigQuery, ETL, Docker, Apache Airflow.\nEducation\nBTech Computer Science\nqa@example.test';
+ const good=analyzeATS(jd,r), weak=analyzeATS(jd,'Experienced retail assistant and customer service professional handling product enquiries, store inventory, cash payments and resolving customer concerns. Worked with sales teams and trained new colleagues.');
+ assert.ok(good.score>=85,JSON.stringify(good));
+ assert.ok(weak.score<40,JSON.stringify(weak));
+ assert.deepEqual(good,analyzeATS(jd,r));
+ assert.ok(good.score>=0&&good.score<=100);
+ assert.equal(good.sections.reduce((n,x)=>n+x.max,0),100);
+ assert.equal(good.sections.reduce((n,x)=>n+x.points,0),good.score);
+ assert.ok(good.matched.some(x=>x.label==='Docker'&&x.priority==='Preferred'));
+ assert.equal(good.minimum,2);assert.equal(good.candidate,2);
+ assert.ok(weak.missing.some(x=>x.label==='Python'));
+ assert.throws(()=>analyzeATS(jd,'  '),/readable resume/i);
+ assert.throws(()=>analyzeATS('short',r),/job description/i);
+});
+test('ATS aliases match accurately, avoid Java/JavaScript substring matching, and handle absent experience',async()=>{
+ const {analyzeATS}=await import('../ui/ats.js');
+ const jd='Software Developer\nRequired skills\nJava, JavaScript, PostgreSQL, REST APIs, .NET.\nPreferred qualifications\nDocker.';
+ const r='Software developer with professional experience delivering reliable web applications with JS, Postgres, RESTful APIs and dotnet.\nSkills\nJavaScript, Docker, PostgreSQL and system integration.';
+ const result=analyzeATS(jd,r);
+ assert.ok(result.matched.some(x=>x.label==='JavaScript'));
+ assert.ok(result.matched.some(x=>x.label==='PostgreSQL'));
+ assert.ok(result.matched.some(x=>x.label==='.NET'));
+ assert.ok(result.matched.some(x=>x.label==='REST API'));
+ assert.ok(result.missing.some(x=>x.label==='Java'));
+ assert.equal(result.minimum,null);
+ assert.equal(result.sections.find(x=>x.label==='Experience evidence').max,0);
+ assert.equal(result.sections.reduce((n,x)=>n+x.max,0),100);
+ assert.equal(result.keywords.find(x=>x.label==='javascript').matched,true);
+ const fallback=analyzeATS('Warehouse team member\nCheck shipments, organize shelves, package parcels accurately and manage incoming deliveries.','Warehouse associate who checks incoming deliveries, organizes shelves, handles parcels and shipment documentation in a timely and accurate manner.');
+ assert.equal(fallback.sections.reduce((n,x)=>n+x.max,0),100);
+ assert.ok(fallback.score>0&&fallback.score<=100);
+});
+test('ATS checker renders inputs and result, serves the local scoring module, and escapes submitted text',async()=>{
+ const {readFile}=await import('node:fs/promises');const vm=await import('node:vm');
+ const {eligibility,experienceRequirement}=await import('../ui/eligibility.js');
+ const {analyzeATS}=await import('../ui/ats.js');
+ const code=(await readFile('ui/app.js','utf8')).replace(/^import .+;\n/gm,'').split('load().then(()=>')[0];
+ const element={addEventListener(){}};const ctx=vm.createContext({document:{querySelector:()=>element},setInterval:()=>0,setTimeout:()=>0,clearTimeout(){},structuredClone,URL,crypto,eligibility,experienceRequirement,analyzeATS});
+ vm.runInContext(code,ctx);
+ const html=vm.runInContext('atsDraft.jd="<img src=x onerror=alert(1)>";atsChecker()',ctx);
+ assert.match(html,/ATS checker/);assert.match(html,/Analyze resume/);assert.match(html,/PDF, DOCX or TXT/);assert.match(html,/&lt;img src=x/);assert.doesNotMatch(html,/<img src=x/);
+ const result=analyzeATS('Backend developer with Java Spring Boot and REST API experience','Java Backend developer with experience designing Spring Boot REST APIs and production web applications. Skills: Java.');
+ const output=vm.runInContext('atsResults('+JSON.stringify(result)+')',ctx);
+ assert.match(output,/Estimated ATS match/);assert.match(output,/Matched skills/);assert.match(output,/Missing job keywords/);assert.match(output,/Recommended improvements/);
+ const script=await worker.fetch(new Request(root+'/ats.js'),env);
+ assert.equal(script.status,200);assert.match(await script.text(),/export \{analyzeATS\}/);
+});
