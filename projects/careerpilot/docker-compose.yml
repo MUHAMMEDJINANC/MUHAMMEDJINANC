@@ -1,0 +1,12 @@
+services:
+  careerpilot:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - careerpilot-data:/app/data
+    environment:
+      CAREERPILOT_DATA: /app/data
+    restart: unless-stopped
+volumes:
+  careerpilot-data:

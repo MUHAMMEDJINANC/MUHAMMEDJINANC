@@ -1,0 +1,8 @@
+PRAGMA journal_mode=WAL;
+CREATE TABLE IF NOT EXISTS accounts(id TEXT PRIMARY KEY,email TEXT UNIQUE NOT NULL,name TEXT NOT NULL,password TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS sessions(id TEXT PRIMARY KEY,user_id TEXT NOT NULL REFERENCES accounts(id),expires_at INTEGER NOT NULL);
+CREATE TABLE IF NOT EXISTS login_attempts(client TEXT NOT NULL,time INTEGER NOT NULL);
+CREATE INDEX IF NOT EXISTS login_attempts_client ON login_attempts(client,time);
+CREATE TABLE IF NOT EXISTS workspaces(user_id TEXT PRIMARY KEY,state TEXT NOT NULL,revision INTEGER NOT NULL DEFAULT 0,updated_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP);
+CREATE TABLE IF NOT EXISTS resume_files(user_id TEXT NOT NULL,resume_id TEXT NOT NULL,name TEXT NOT NULL,content_type TEXT NOT NULL,bytes BLOB NOT NULL,PRIMARY KEY(user_id,resume_id));
+CREATE TABLE IF NOT EXISTS feed_runs(user_id TEXT NOT NULL,source_id TEXT NOT NULL,last_attempt INTEGER NOT NULL,PRIMARY KEY(user_id,source_id));

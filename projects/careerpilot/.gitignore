@@ -1,0 +1,14 @@
+dist/
+__pycache__/
+*.pyc
+.env
+*.sqlite*
+data/
+.venv/
+node_modules/
+.sites-runtime/
+
+# Android signing material (never commit)
+/android/signing-key.pem
+/android/signing-cert.pem
+/android/__pycache__/
